@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HPlace | A Library of Flavors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <svg viewBox="0 0 120 80" class="logo-svg">
+                    <defs>
+                        <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#c9a962"/>
+                            <stop offset="100%" style="stop-color:#a88a4a"/>
+                        </linearGradient>
+                    </defs>
+                    <!-- Book spine -->
+                    <rect x="15" y="10" width="12" height="60" rx="2" fill="url(#goldGradient)" opacity="0.9"/>
+                    <rect x="18" y="15" width="6" height="50" rx="1" fill="#0a0a0f"/>
+                    <!-- H letter -->
+                    <path d="M40 20 L40 60 M40 40 L60 40 M60 20 L60 60" stroke="url(#goldGradient)" stroke-width="5" stroke-linecap="round"/>
+                    <!-- Smoke wisps -->
+                    <path d="M75 45 Q85 35, 80 25 Q75 15, 85 10" stroke="url(#goldGradient)" stroke-width="2" fill="none" opacity="0.6"/>
+                    <path d="M85 50 Q95 40, 90 30 Q85 20, 95 15" stroke="url(#goldGradient)" stroke-width="1.5" fill="none" opacity="0.4"/>
+                    <path d="M95 48 Q105 38, 100 28" stroke="url(#goldGradient)" stroke-width="1" fill="none" opacity="0.3"/>
+                </svg>
+                <span class="logo-text">HPlace</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#library">The Library</a></li>
+                <li><a href="#brunch">Brunch</a></li>
+                <li><a href="#japanese">Japanese</a></li>
+                <li><a href="#western">Western</a></li>
+                <li><a href="#shisha">Shisha</a></li>
+                <li><a href="#drinks">Drinks</a></li>
+                <li><a href="#visit" class="nav-cta">Visit Us</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweql0fWse5XTqpDm1-buYSCtP7bH2Sqnxokh_xXSHB4-Zx1OiZ3UGJwXVMmW6-lEm-n2cjtYq3y7uVLXXg87eHxirq9MwCDArAeup0WEYgcERBQy81d2R2z3Z5tySdPWsieksDSQj38HHkrQ=w1920-h1080-k-no" alt="HPlace interior with shisha, burgers and bookshelves">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-logo">
+                <svg viewBox="0 0 200 140" class="hero-logo-svg">
+                    <defs>
+                        <linearGradient id="heroGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#c9a962"/>
+                            <stop offset="50%" style="stop-color:#e8d5a3"/>
+                            <stop offset="100%" style="stop-color:#c9a962"/>
+                        </linearGradient>
+                    </defs>
+                    <!-- Book -->
+                    <rect x="25" y="20" width="20" height="100" rx="3" fill="url(#heroGold)" opacity="0.9"/>
+                    <rect x="30" y="28" width="10" height="84" rx="2" fill="#0a0a0f"/>
+                    <!-- H -->
+                    <path d="M65 35 L65 105 M65 70 L95 70 M95 35 L95 105" stroke="url(#heroGold)" stroke-width="8" stroke-linecap="round"/>
+                    <!-- Smoke -->
+                    <path d="M120 75 Q140 55, 130 35 Q120 15, 140 5" stroke="url(#heroGold)" stroke-width="3" fill="none" opacity="0.7"/>
+                    <path d="M140 80 Q160 60, 150 40 Q140 20, 160 10" stroke="url(#heroGold)" stroke-width="2.5" fill="none" opacity="0.5"/>
+                    <path d="M155 78 Q175 58, 165 38" stroke="url(#heroGold)" stroke-width="2" fill="none" opacity="0.3"/>
+                </svg>
+            </div>
+            <h1 class="hero-title">A Library of Flavors</h1>
+            <p class="hero-subtitle">Where books meet bites, and shisha meets stories</p>
+            <div class="hero-meta">
+                <span class="rating">★ 4.8</span>
+                <span class="reviews">494 reviews</span>
+                <span class="location">Canggu, Bali</span>
+            </div>
+            <div class="hero-cta">
+                <a href="#visit" class="btn-primary">Find Your Table</a>
+                <a href="#library" class="btn-secondary">Explore the Library</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- The Library (About) -->
+    <section id="library" class="section library-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Concept</span>
+                <h2 class="section-title">The Library</h2>
+                <p class="section-subtitle">Read. Eat. Smoke. Repeat.</p>
+            </div>
+            <div class="library-grid">
+                <div class="library-image main-image">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipOMXnHNpsJy8nT99YRGkjMuA_CAjQDPS3otgjom=w1920-h1080-k-no" alt="HPlace interior with floor-to-ceiling bookshelves">
+                    <div class="image-caption">Floor-to-ceiling wisdom</div>
+                </div>
+                <div class="library-content">
+                    <p class="lead-text">In the heart of Canggu, we've built something different. A sanctuary where the written word meets culinary craft, where industrial aesthetics embrace tropical warmth.</p>
+                    <p>Our walls are lined with thousands of books — philosophy, fiction, poetry, and art. Concrete tables meet lush greenery. The ceiling reveals its industrial bones while warm lighting invites you to linger.</p>
+                    <p>This isn't just a café. It's not merely a restaurant. It's a living library where every visit writes a new chapter in your story.</p>
+                    <div class="library-features">
+                        <div class="feature">
+                            <span class="feature-icon">📚</span>
+                            <span>Curated Book Collection</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🌿</span>
+                            <span>Tropical Industrial Design</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">💻</span>
+                            <span>Work-Friendly Spaces</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🌙</span>
+                            <span>Open Late</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="library-image secondary-image">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipO-TPMB9F7bUOzWefV_tftrfsfrU2qVv4R7TXYI=w1920-h1080-k-no" alt="Shisha among the bookshelves">
+                    <div class="image-caption">Smoke among the shelves</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All-Day Brunch -->
+    <section id="brunch" class="section brunch-section">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">Morning to Night</span>
+                <h2 class="section-title">All-Day Brunch</h2>
+                <p class="section-subtitle">From Sunrise to Sunset</p>
+            </div>
+            <div class="brunch-showcase">
+                <div class="brunch-image-grid">
+                    <div class="brunch-img large">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipNqIxvd-XXN6iwL6WPZe2HY4fh55Gh0AjJZbqHZ=w1920-h1080-k-no" alt="All day brunch menu board">
+                    </div>
+                    <div class="brunch-img">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipPSb4JxmsG8TAHVgxfIS1Yb5w94q4UMDpLdpFsJ=w1920-h1080-k-no" alt="Brunch menu">
+                    </div>
+                </div>
+                <div class="brunch-content">
+                    <p class="lead-text">Breakfast isn't just for morning people. Our all-day brunch menu celebrates the most important meal — whenever hunger strikes.</p>
+                    <p>From classic eggs and avocado toast to our signature smoothie bowls, every dish is crafted with the same care as a well-written sentence. Fresh ingredients, bold flavors, and presentation worthy of your feed.</p>
+                    <div class="menu-highlights">
+                        <div class="menu-item">
+                            <span class="item-name">The Writer's Breakfast</span>
+                            <span class="item-desc">Eggs your way, sourdough, smashed avo, cherry tomatoes</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Tropical Bowl</span>
+                            <span class="item-desc">Dragon fruit, mango, granola, coconut flakes</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Pancake Stack</span>
+                            <span class="item-desc">Fluffy pancakes, maple syrup, seasonal berries</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Japanese Kitchen -->
+    <section id="japanese" class="section japanese-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">East Meets West</span>
+                <h2 class="section-title">The Japanese Kitchen</h2>
+                <p class="section-subtitle">Precision. Passion. Perfection.</p>
+            </div>
+            <div class="japanese-gallery">
+                <div class="japanese-card featured">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipMyXykv1lnoQMz6-gpj0g90-uZdG05dy2qW2VU4=w1920-h1080-k-no" alt="Fresh sushi nigiri">
+                    <div class="card-overlay">
+                        <h3>Artisan Sushi</h3>
+                        <p>Hand-pressed nigiri, sliced with precision</p>
+                    </div>
+                </div>
+                <div class="japanese-card">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweomOFG-45hrHXHMmEuvc7vNTsH6qUd_8dwjyg46TvJrEZ276AssRwuwBUHDZNw46HIjHMDij1Qd02NMf5CHdnU4so_x1-iaHrVCq3qyfTdOTJvAe-tPuT-bczsotT9oytCe1WNNDiAhgsuT=w1920-h1080-k-no" alt="Sushi rolls">
+                    <div class="card-overlay">
+                        <h3>Signature Rolls</h3>
+                        <p>Creative combinations, classic technique</p>
+                    </div>
+                </div>
+                <div class="japanese-card">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweq_gUh2pmvXqAP3eoa5pNQPT5XiFN-V29cICxxeEzkeLuVUwiLTLCPRtOAYZJrvrE3vKAwb4qHC5j0rZ1RzNga0UX2BDNFjGv0A-R69a-Jr0U9YDrShLKyOgUvJoaUbcyQV64btfJYEc5ag=w1920-h1080-k-no" alt="Poke bowl">
+                    <div class="card-overlay">
+                        <h3>Poke Bowls</h3>
+                        <p>Fresh catch, vibrant toppings</p>
+                    </div>
+                </div>
+                <div class="japanese-card">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipNx7NAJl09gvEFNdXDALKxbcEiCb1uUYc3zX3MD=w1920-h1080-k-no" alt="Yakitori with rice">
+                    <div class="card-overlay">
+                        <h3>Yakitori & Rice</h3>
+                        <p>Charcoal-grilled perfection</p>
+                    </div>
+                </div>
+                <div class="japanese-card wide">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipP0wOovqsL5Fw571WUV36bBO4dv99ehlNckY6zL=w1920-h1080-k-no" alt="Poke bowl with coconut drink">
+                    <div class="card-overlay">
+                        <h3>The Complete Experience</h3>
+                        <p>Where every element harmonizes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Western Comfort -->
+    <section id="western" class="section western-section">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">Familiar Favorites</span>
+                <h2 class="section-title">Western Comfort</h2>
+                <p class="section-subtitle">Familiar flavors, elevated</p>
+            </div>
+            <div class="western-grid">
+                <div class="western-card hero-card">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipOT9QpjF8TJ7YpLWG-hgh4xqbno2o5fZTu2Ns78=w1920-h1080-k-no" alt="Gourmet burger with sweet potato fries">
+                    <div class="western-content">
+                        <h3>The HPlace Burger</h3>
+                        <p>Grass-fed beef, brioche bun, house sauce, caramelized onions. Served with hand-cut sweet potato fries.</p>
+                        <span class="dish-tag">Signature</span>
+                    </div>
+                </div>
+                <div class="western-card">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipPfJYd3tRe038La3k8McLzHo0XRtV2RrzvoQzzV=w1920-h1080-k-no" alt="Grilled cheese sandwiches">
+                    <div class="western-content">
+                        <h3>Grilled Cheese</h3>
+                        <p>Three-cheese blend, sourdough, tomato bisque</p>
+                    </div>
+                </div>
+                <div class="western-card">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweql0fWse5XTqpDm1-buYSCtP7bH2Sqnxokh_xXSHB4-Zx1OiZ3UGJwXVMmW6-lEm-n2cjtYq3y7uVLXXg87eHxirq9MwCDArAeup0WEYgcERBQy81d2R2z3Z5tySdPWsieksDSQj38HHkrQ=w1920-h1080-k-no" alt="Burger with shisha">
+                    <div class="western-content">
+                        <h3>Perfect Pairing</h3>
+                        <p>Burgers, books, and shisha — the HPlace trinity</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shisha Collection -->
+    <section id="shisha" class="section shisha-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">The Collection</span>
+                <h2 class="section-title">The Shisha Collection</h2>
+                <p class="section-subtitle">Smoke Among the Shelves</p>
+            </div>
+            <div class="shisha-showcase">
+                <div class="shisha-hero">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweo57yXsKf3WOS305r6BrAAIwPR6SGf8dDG_70_iANfhGpmPIYxkE3pqtT7p6nqJ-7NxHsICzTSlKOr2Gwl_T2UPcK6QWlAa3a1oX54Q__INP15xm-gl0d1FSW0RkFxbBPqp0sHnX4QWQuM=w1920-h1080-k-no" alt="Shisha and sushi on table">
+                    <div class="shisha-hero-overlay">
+                        <h3>Curated Flavors</h3>
+                        <p>From classic double apple to exotic blends, our shisha menu reads like a library catalog. Each flavor tells a story.</p>
+                    </div>
+                </div>
+                <div class="shisha-grid">
+                    <div class="shisha-card">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqetEo8gbJ9l6Y3O0T8sCRfjwAMjx_gtzeEWedg9chWELIwrv-N84cTTafA0Mln4mR5gK1Ss9vgr7jrYKhTcztzZcHwmXyWq-JX0HZW6lKN7c2FQU7qwedw_3r_W5TE54W-qZaa5Fr-L8uv=w1920-h1080-k-no" alt="Shisha with cocktails and sushi">
+                        <div class="shisha-card-content">
+                            <h4>The Experience</h4>
+                            <p>Premium charcoal, premium tobacco, premium company</p>
+                        </div>
+                    </div>
+                    <div class="shisha-card">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipPSb4JxmsG8TAHVgxfIS1Yb5w94q4UMDpLdpFsJ=w1920-h1080-k-no" alt="Shisha with mojito and sushi">
+                        <div class="shisha-card-content">
+                            <h4>The Ritual</h4>
+                            <p>Slow down. Breathe. Let the conversation flow.</p>
+                        </div>
+                    </div>
+                    <div class="shisha-card">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipO-TPMB9F7bUOzWefV_tftrfsfrU2qVv4R7TXYI=w1920-h1080-k-no" alt="Shisha in library setting">
+                        <div class="shisha-card-content">
+                            <h4>The Setting</h4>
+                            <p>There's no better backdrop than books</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Craft Libations -->
+    <section id="drinks" class="section drinks-section">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">Liquid Poetry</span>
+                <h2 class="section-title">Craft Libations</h2>
+                <p class="section-subtitle">Sip, savor, repeat</p>
+            </div>
+            <div class="drinks-grid">
+                <div class="drinks-card featured">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipOq881KeE037YggwXa1XLPg1IhzZWNYCFVy-0AQ=w1920-h1080-k-no" alt="Three craft cocktails">
+                    <div class="drinks-content">
+                        <h3>Signature Cocktails</h3>
+                        <p>Our bartenders are mixologists, crafting liquid stories in every glass. From classic mojitos to Bali-inspired creations.</p>
+                    </div>
+                </div>
+                <div class="drinks-card">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipPkvygS0A_ZYSvVoNWWlTTaoMis-ZvABakStTPE=w1920-h1080-k-no" alt="Chai tea">
+                    <div class="drinks-content">
+                        <h3>Artisan Chai</h3>
+                        <p>House-blended spices, steamed milk, perfect comfort</p>
+                    </div>
+                </div>
+                <div class="drinks-card">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipP0wOovqsL5Fw571WUV36bBO4dv99ehlNckY6zL=w1920-h1080-k-no" alt="Fresh coconut drink">
+                    <div class="drinks-content">
+                        <h3>Tropical Refreshers</h3>
+                        <p>Fresh coconut, tropical juices, island vibes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit / Contact -->
+    <section id="visit" class="section visit-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Find Us</span>
+                <h2 class="section-title">Visit HPlace</h2>
+                <p class="section-subtitle">Your table awaits</p>
+            </div>
+            <div class="visit-grid">
+                <div class="visit-info">
+                    <div class="info-card">
+                        <h3>Location</h3>
+                        <p>Jl. Batu Mejan No.108<br>Canggu, Bali 80361</p>
+                        <a href="https://maps.google.com/?q=Jl.+Batu+Mejan+No.108+Canggu+Bali" target="_blank" class="link-arrow">Get Directions →</a>
+                    </div>
+                    <div class="info-card">
+                        <h3>Contact</h3>
+                        <p><a href="tel:+6281138113911">+62 811-3811-3911</a></p>
+                        <p class="small">Reservations recommended for dinner</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Hours</h3>
+                        <div class="hours-row">
+                            <span>Monday - Friday</span>
+                            <span>8:00 AM - 11:00 PM</span>
+                        </div>
+                        <div class="hours-row">
+                            <span>Saturday - Sunday</span>
+                            <span>8:00 AM - 12:00 AM</span>
+                        </div>
+                    </div>
+                    <div class="info-card social-card">
+                        <h3>Follow the Story</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Google Maps">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="visit-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3944.1234567890123!2d115.12345678901234!3d-8.123456789012345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOMKwMDcnMjQuNCJTIDExNcKwMDcnMjQuNCJF!5e0!3m2!1sen!2sid!4v1234567890123!5m2!1sen!2sid"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <svg viewBox="0 0 120 80" class="footer-logo">
+                        <defs>
+                            <linearGradient id="footerGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#c9a962"/>
+                                <stop offset="100%" style="stop-color:#a88a4a"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="15" y="10" width="12" height="60" rx="2" fill="url(#footerGold)"/>
+                        <rect x="18" y="15" width="6" height="50" rx="1" fill="#0a0a0f"/>
+                        <path d="M40 20 L40 60 M40 40 L60 40 M60 20 L60 60" stroke="url(#footerGold)" stroke-width="5" stroke-linecap="round"/>
+                        <path d="M75 45 Q85 35, 80 25 Q75 15, 85 10" stroke="url(#footerGold)" stroke-width="2" fill="none" opacity="0.6"/>
+                    </svg>
+                    <p class="footer-tagline">A Library of Flavors</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#library">The Library</a>
+                    <a href="#brunch">Brunch</a>
+                    <a href="#japanese">Japanese</a>
+                    <a href="#western">Western</a>
+                    <a href="#shisha">Shisha</a>
+                    <a href="#drinks">Drinks</a>
+                    <a href="#visit">Visit</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HPlace. All rights reserved.</p>
+                <p class="footer-credit">Jl. Batu Mejan No.108, Canggu, Bali</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
